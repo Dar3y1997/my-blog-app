@@ -164,13 +164,6 @@ export default function Navbar({ activePage }) {
             </Link>
           ))}
         </div>
-
-        {/* Drawer footer */}
-        <div className="relative px-6 py-6 border-t" style={{ borderColor: "rgba(255,255,255,0.05)" }}>
-          <p className="text-xs uppercase tracking-widest" style={{ color: "rgba(0,212,255,0.3)" }}>
-            Built with Next.js
-          </p>
-        </div>
       </div>
     </>
   );
